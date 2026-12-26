@@ -84,7 +84,7 @@ fun countLines(input: BufferedReader): Int = input.useLines { lines -> lines.cou
 countLines("a\n\nb\n".reader().buffered())       // => 2
 ```
 
-Pass `System.in.bufferedReader()` in the real program. For a prompt, `readln()` returns a line and throws at the end of input, and `readlnOrNull()` returns `null` instead.
+Pass ``System.`in`.bufferedReader()`` in the real program, with backticks, since `in` is a keyword. For a prompt, `readln()` returns a line and throws at the end of input, and `readlnOrNull()` returns `null` instead.
 
 `System.console()` is `null` when there's no terminal. Its `readPassword()` reads without echoing.
 

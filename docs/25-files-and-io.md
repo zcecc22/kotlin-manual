@@ -144,6 +144,8 @@ config.writeAtomically("{}")
 config.readText()       // => "{}"
 ```
 
+> ⚠️ **Gotcha:** The new file has the permissions of the temporary one, which only its owner may read and write. If another user has to read it, such as a web server, copy the old file's permissions before the move, with `setPosixFilePermissions`.
+
 Readers see either the old or the new version, never a mixture. (To survive a power cut too, the data has to be forced to disk first, with `FileChannel.force`.)
 
 ---
