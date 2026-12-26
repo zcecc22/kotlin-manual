@@ -115,6 +115,10 @@ Code that intentionally fails is labelled **`// Does not compile`** or **`// Thr
 
 Examples build on earlier ones in the same chapter. Imports are left out where the chapter's text names the library.
 
+### Checking the examples
+
+`tools/check.sh` compiles every example, runs it, and compares the results with the `// =>`, `// Throws` and `// prints:` comments. It also checks links and headings. It runs on Linux, needs Python 3 and curl, and downloads the pinned compiler and libraries into `tools/.work`. The same script runs on every push. For a new example, write `// => ?` and run it with `--fill`.
+
 ---
 
 ## The five-minute version
